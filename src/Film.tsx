@@ -51,14 +51,15 @@ const Mark: React.FC<{ size: number; color: string }> = ({ size, color }) => (
 const WHOLE = /([A-Z]{2,}[a-z]?-[A-Za-z0-9]+|PeptideCompare\.co\S*|(?:December|Dec) \d+)/g;
 const T: React.FC<{ children: string }> = ({ children }) => <>{children.split(WHOLE).map((x, i) => (i % 2 ? <span key={i} style={{ whiteSpace: "nowrap" }}>{x}</span> : x))}</>;
 
+const WIDE = 166 / 360; // a drawn vessel's width against its height
 /** A vial or a nasal spray, drawn: what the film is about, readable at thumbnail size. */
 const Vessel: React.FC<{ art: Art; height: number }> = ({ art, height }) => {
   const vial = art.kind === "vial";
   const [x, y, w, h] = vial ? [22, 92, 156, 258] : [32, 136, 136, 214];
   const labelTop = vial ? 176 : 196;
-  const size = Math.min(46, (w - 14) / (0.6 * art.label.length));
+  const size = Math.min(vial ? 46 : 40, (w - 14) / (0.64 * art.label.length));
   return (
-    <svg width={(height * 200) / 360} height={height} viewBox="0 0 200 360">
+    <svg width={height * WIDE} height={height} viewBox="17 0 166 360">
       {vial ? (
         <g><rect x={58} y={8} width={84} height={42} rx={9} fill={C.paper} /><rect x={66} y={46} width={68} height={30} rx={4} fill="#A1A1AA" /><rect x={74} y={72} width={52} height={26} fill="#3F3F46" /></g>
       ) : (
@@ -73,7 +74,7 @@ const Vessel: React.FC<{ art: Art; height: number }> = ({ art, height }) => {
   );
 };
 const Vessels: React.FC<{ art: Art[]; height: number }> = ({ art, height }) => (
-  <div style={{ display: "flex", alignItems: "flex-end", gap: height * 0.05 }}>{art.map((a, i) => <Vessel key={i} art={a} height={height} />)}</div>
+  <div style={{ display: "flex", alignItems: "flex-end", gap: height * 0.09 }}>{art.map((a, i) => <Vessel key={i} art={a} height={height} />)}</div>
 );
 
 const Chrome: React.FC<{ stamp: string; dark: boolean }> = ({ stamp, dark }) => {
@@ -324,7 +325,7 @@ const OutroScene: React.FC<{ s: Extract<Scene, { kind: "outro" }> }> = ({ s }) =
     <AbsoluteFill style={{ background: C.ink, padding: pad, justifyContent: "center", fontFamily: sans }}>
       <div style={{ opacity: p, transform: `translateY(${(1 - p) * 24 * u}px)` }}>
         <div style={{ fontWeight: 600, fontSize: (vertical ? 60 : 58) * u, color: C.paper, lineHeight: 1.15, letterSpacing: -1.5 * u, textWrap: "balance" }}><T>{s.line}</T></div>
-        <div style={{ display: "inline-block", fontWeight: 700, fontSize: (vertical ? 68 : 92) * u, letterSpacing: -2.5 * u, color: C.ink, background: C.paper, borderRadius: 24 * u, padding: `${20 * u}px ${34 * u}px`, marginTop: 40 * u, whiteSpace: "nowrap" }}>{s.url}</div>
+        <div style={{ display: "inline-block", fontWeight: 700, fontSize: (vertical ? Math.min(68, 1580 / s.url.length) : 92) * u, letterSpacing: -2.5 * u, color: C.ink, background: C.paper, borderRadius: 24 * u, padding: `${20 * u}px ${34 * u}px`, marginTop: 40 * u, whiteSpace: "nowrap" }}>{s.url}</div>
         <div style={{ marginTop: 40 * u }}>
           {s.lines.map((l) => <div key={l} style={{ fontSize: (vertical ? 36 : 33) * u, color: "#D4D4D8", marginTop: 14 * u, lineHeight: 1.35 }}><T>{l}</T></div>)}
         </div>
@@ -372,14 +373,14 @@ export const Film: React.FC<FilmProps> = ({ film, voice }) => {
 export const Thumb: React.FC<FilmProps> = ({ film }) => {
   const { u } = useLayout();
   const lines = film.thumb.big.split("\n");
-  const picture = [900, 700, 500][film.art.length - 1];
-  const room = 1920 - 2 * 76 - 60 - film.art.length * picture * (200 / 360) - (film.art.length - 1) * picture * 0.05;
+  const picture = [900, 760, 560][film.art.length - 1];
+  const room = 1920 - 2 * 76 - 60 - film.art.length * picture * WIDE - (film.art.length - 1) * picture * 0.09;
   const size = Math.min(290, room / (0.57 * Math.max(...lines.map((l) => l.length))));
   return (
     <AbsoluteFill style={{ background: C.ink, padding: `0 ${76 * u}px`, flexDirection: "row", alignItems: "center", gap: 60 * u, fontFamily: sans }}>
       <div style={{ flex: 1, minWidth: 0 }}>
         {lines.map((l) => <div key={l} style={{ fontWeight: 700, fontSize: size * u, color: C.paper, lineHeight: 0.98, letterSpacing: -size * 0.045 * u, whiteSpace: "nowrap" }}>{l}</div>)}
-        <div style={{ display: "inline-block", marginTop: 54 * u, fontWeight: 600, fontSize: 76 * u, lineHeight: 1.1, letterSpacing: -2 * u, color: C.ink, background: C.paper, borderRadius: 22 * u, padding: `${20 * u}px ${34 * u}px` }}>{film.thumb.small}</div>
+        <div style={{ display: "inline-block", marginTop: 54 * u, fontWeight: 600, fontSize: 76 * u, lineHeight: 1.1, letterSpacing: -2 * u, color: C.ink, background: C.paper, borderRadius: 22 * u, padding: `${20 * u}px ${34 * u}px`, whiteSpace: "nowrap" }}>{film.thumb.small}</div>
       </div>
       <Vessels art={film.art} height={picture * u} />
     </AbsoluteFill>

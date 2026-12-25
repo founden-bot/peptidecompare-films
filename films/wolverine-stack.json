@@ -114,7 +114,7 @@
         },
         {
           "mark": "3",
-          "label": "How many days does it last?",
+          "label": "How long does it last?",
           "note": "Without that, two prices don't compare"
         }
       ],
