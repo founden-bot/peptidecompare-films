@@ -4,9 +4,19 @@
   "page": "/compare/sermorelin-vs-tesamorelin",
   "short": "versus",
   "stamp": "FDA and PubMed records, Dec 2026",
+  "art": [
+    {
+      "kind": "vial",
+      "label": "Sermorelin"
+    },
+    {
+      "kind": "vial",
+      "label": "Tesamorelin"
+    }
+  ],
   "thumb": {
-    "big": "One is approved",
-    "small": "Sermorelin vs tesamorelin"
+    "big": "Only 1 is\napproved",
+    "small": "Which one?"
   },
   "shorts": [
     0,

@@ -4,9 +4,19 @@
   "page": "/prices/nad-plus",
   "short": "nad",
   "stamp": "Read on US clinics' own pages, Dec 2026",
+  "art": [
+    {
+      "kind": "spray",
+      "label": "NAD+"
+    },
+    {
+      "kind": "vial",
+      "label": "NAD+"
+    }
+  ],
   "thumb": {
-    "big": "Spray or shot?",
-    "small": "NAD+ prices compared"
+    "big": "Spray\nor shot?",
+    "small": "What each costs"
   },
   "shorts": [
     0,

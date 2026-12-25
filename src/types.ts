@@ -9,6 +9,9 @@ export type Bar = { label: string; note?: string; value: number; display: string
 export type Side = { value: string; label: string; note?: string; tone: Tone };
 export type Row = { mark: string; label: string; note?: string; /** Drawn grey: not sold, not covered. */ off?: boolean };
 
+/** A drawn vial or nasal spray with the subject on its label, in the opening and the thumbnail. Never a real product's. */
+export type Art = { kind: "vial" | "spray"; label: string };
+
 /** Every scene names its chapter (YouTube chapters in the description, from the scenes' timing). */
 export type Scene = { chapter: string; narration: string } & (
   | { kind: "title"; kicker: string; title: string; sub: string }
@@ -30,7 +33,8 @@ export type Film = {
   readOn: string;
   /** Shown top right on every wide frame. */
   stamp: string;
-  /** The picture people choose from: a few words, very large. */
+  art: Art[];
+  /** The picture people choose from: a few words, very large, on two lines. */
   thumb: { big: string; small: string };
   scenes: Scene[];
   /** The scenes (by index) the vertical Short keeps. Each must stand without the ones left out. */

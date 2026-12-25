@@ -4,9 +4,15 @@
   "page": "/prescription",
   "short": "online",
   "stamp": "Read on US clinics' own pages, Dec 2026",
+  "art": [
+    {
+      "kind": "vial",
+      "label": "Rx"
+    }
+  ],
   "thumb": {
-    "big": "What do clinics ask?",
-    "small": "Peptides prescribed online"
+    "big": "Peptides\nonline",
+    "small": "What clinics ask"
   },
   "shorts": [
     0,

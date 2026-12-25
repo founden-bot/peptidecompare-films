@@ -4,8 +4,14 @@
   "page": "/prices/bpc-157",
   "short": "bpc",
   "stamp": "Read on US clinics' own pages, Dec 24, 2026",
+  "art": [
+    {
+      "kind": "vial",
+      "label": "BPC-157"
+    }
+  ],
   "thumb": {
-    "big": "BPC-157 cost",
+    "big": "What it\ncosts",
     "small": "With a prescription"
   },
   "shorts": [

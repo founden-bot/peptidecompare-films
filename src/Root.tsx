@@ -7,7 +7,7 @@ import type { FilmProps } from "./types";
 const sample: FilmProps = {
   voice: null,
   film: {
-    slug: "sample", page: "/prices", short: "prices", readOn: "2026-12-25", stamp: "", thumb: { big: "A film", small: "" }, shorts: [0],
+    slug: "sample", page: "/prices", short: "prices", readOn: "2026-12-25", stamp: "", art: [{ kind: "vial", label: "Rx" }], thumb: { big: "A film", small: "" }, shorts: [0],
     youtube: { title: "", shortsTitle: "", description: "", tags: [] },
     scenes: [{ chapter: "Sample", kind: "title", kicker: "Sample", title: "A film", sub: "Pass a film as props.", narration: "A sample." }],
   },

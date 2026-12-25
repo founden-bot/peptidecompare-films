@@ -7,7 +7,8 @@ const MAX = 11; // words a merged caption may hold
 const CLAUSE = 15; // a single clause up to this many words stays whole rather than breaking mid-phrase
 
 export const splitPhrases = (text: string): string[] => {
-  const sentences = text.match(/[^.!?]+[.!?]+["')]?|[^.!?]+$/g) ?? [text];
+  // A sentence ends at a mark with a space after it: the dot in "PeptideCompare.co/rules" ends nothing.
+  const sentences = text.match(/.+?(?:[.!?]+["')]?(?=\s|$)|$)/g) ?? [text];
   const out: string[] = [];
   for (const sentence of sentences.map((x) => x.trim()).filter(Boolean)) {
     if (sentence.split(/\s+/).length <= MAX) {
@@ -15,7 +16,7 @@ export const splitPhrases = (text: string): string[] => {
       continue;
     }
     // Clauses end at a comma, semicolon or colon; long clauses are cut into even runs of words.
-    const clauses = (sentence.match(/[^,;:]+[,;:]?/g) ?? [sentence]).map((c) => c.trim()).filter(Boolean);
+    const clauses = (sentence.match(/.+?(?:[,;:](?=\s|$)|$)/g) ?? [sentence]).map((c) => c.trim()).filter(Boolean);
     const pieces: string[] = [];
     for (const clause of clauses) {
       const words = clause.split(/\s+/);

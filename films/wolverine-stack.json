@@ -4,8 +4,18 @@
   "page": "/prices/wolverine-vs-glow-vs-klow",
   "short": "wolverine",
   "stamp": "Read on US clinics' own pages, Dec 24, 2026",
+  "art": [
+    {
+      "kind": "vial",
+      "label": "BPC-157"
+    },
+    {
+      "kind": "vial",
+      "label": "TB-500"
+    }
+  ],
   "thumb": {
-    "big": "Wolverine stack",
+    "big": "Wolverine\nstack",
     "small": "One vial or two?"
   },
   "shorts": [

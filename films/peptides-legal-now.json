@@ -4,9 +4,23 @@
   "page": "/compounds",
   "short": "rules",
   "stamp": "HHS policy of Dec 23, 2026",
+  "art": [
+    {
+      "kind": "vial",
+      "label": "BPC-157"
+    },
+    {
+      "kind": "vial",
+      "label": "TB-500"
+    },
+    {
+      "kind": "vial",
+      "label": "MOTS-c"
+    }
+  ],
   "thumb": {
-    "big": "Legal now?",
-    "small": "6 peptides, new US policy"
+    "big": "Legal\nnow?",
+    "small": "6 peptides, new policy"
   },
   "shorts": [
     0,

@@ -4,9 +4,19 @@
   "page": "/clinics/hims",
   "short": "hims",
   "stamp": "Read on Hims' own pages, Dec 23, 2026",
+  "art": [
+    {
+      "kind": "vial",
+      "label": "Sermorelin"
+    },
+    {
+      "kind": "vial",
+      "label": "NAD+"
+    }
+  ],
   "thumb": {
-    "big": "Hims peptides",
-    "small": "What they really cost"
+    "big": "Hims\npeptides",
+    "small": "$149 or $198 a month?"
   },
   "shorts": [
     0,

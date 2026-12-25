@@ -4,9 +4,15 @@
   "page": "/peptide-tracker",
   "short": "tracker",
   "stamp": "Free, no email and no account",
+  "art": [
+    {
+      "kind": "vial",
+      "label": "6 left"
+    }
+  ],
   "thumb": {
-    "big": "Free tracker",
-    "small": "Peptide log for Excel and Sheets"
+    "big": "Free\ntracker",
+    "small": "Excel and Sheets"
   },
   "shorts": [
     0,
@@ -103,7 +109,7 @@
         },
         {
           "mark": "Yes",
-          "label": "Works out your cost a month",
+          "label": "Works out a month's cost",
           "note": "From what you paid and how long it lasted"
         },
         {
