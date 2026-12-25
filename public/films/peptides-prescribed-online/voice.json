@@ -1,0 +1,35 @@
+{
+  "voiceModel": "aura-2-thalia-en",
+  "scenes": [
+    {
+      "file": "films/peptides-prescribed-online/scene-0-cf7927710039.mp3",
+      "seconds": 12.528,
+      "text": "How do you get peptides prescribed online? We read the pages of more than 500 US clinics that offer it. Here is what they ask for, what it costs, and three questions to ask before you pay."
+    },
+    {
+      "file": "films/peptides-prescribed-online/scene-1-6f75db7d22c4.mp3",
+      "seconds": 16.104,
+      "text": "It works in three steps. You answer the clinic's health questions. A licensed clinician reviews your answers and decides. And if you are prescribed, a pharmacy ships it to you, in your own name. A site that skips the clinician is selling something else: vials that are not made for people."
+    },
+    {
+      "file": "films/peptides-prescribed-online/scene-2-5d13a2b53d4c.mp3",
+      "seconds": 18.864,
+      "text": "Of the 379 clinics whose pages say what they ask, 201 need only an online form. 64 add a video visit, but only where state law requires one. 24 say no lab work is needed. And 154 charge nothing if you are not prescribed."
+    },
+    {
+      "file": "films/peptides-prescribed-online/scene-3-045c1e1bc433.mp3",
+      "seconds": 19.488,
+      "text": "What does it cost? These are cash prices, paid without insurance. At the middle clinic, sermorelin is 181 dollars a month, NAD+ is 166, and glutathione is 129. Some clinics charge less than half of that, so compare before you fill in a form."
+    },
+    {
+      "file": "films/peptides-prescribed-online/scene-4-c93c3750994f.mp3",
+      "seconds": 9.984,
+      "text": "Three questions before you pay a clinic. Which pharmacy fills the prescription? Is there a membership on top of the price? And do you get your money back if the clinician says no?"
+    },
+    {
+      "file": "films/peptides-prescribed-online/scene-5-4fd9b7a27de4.mp3",
+      "seconds": 7.224,
+      "text": "For each clinic's answers and prices, treatment by treatment, go to PeptideCompare.co/online."
+    }
+  ]
+}

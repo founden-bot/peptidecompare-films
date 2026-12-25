@@ -1,0 +1,35 @@
+{
+  "voiceModel": "aura-2-thalia-en",
+  "scenes": [
+    {
+      "file": "films/bpc-157-prescription/scene-0-6e4b5e79db74.mp3",
+      "seconds": 13.416,
+      "text": "Can you get BPC-157 with a prescription in the US? Yes. 146 online clinics list a price for it. Here is what a month costs, what changed in December, and how much research there is."
+    },
+    {
+      "file": "films/bpc-157-prescription/scene-1-752674e5dafa.mp3",
+      "seconds": 25.104,
+      "text": "What changed? On December 23, 2026, the US health department, HHS, said it does not intend to act against licensed pharmacies that make BPC-157 on prescription. As an injection, by mouth, or on the skin. That is not FDA approval, and HHS can take the policy back."
+    },
+    {
+      "file": "films/bpc-157-prescription/scene-2-e309498c142e.mp3",
+      "seconds": 22.104,
+      "text": "What does a month of BPC-157 cost? At the middle clinic, about 192 dollars. Capsules alone are about 181. The lowest price we found comes to about 106 a month, because 149 dollars there covers 42 days. So always ask how many days one payment lasts."
+    },
+    {
+      "file": "films/bpc-157-prescription/scene-3-018f152e1af6.mp3",
+      "seconds": 22.176,
+      "text": "How much research is there on BPC-157? PubMed, the US government's library of medical papers, lists 236. 104 of them are studies in animals only, and none is a clinical trial. Two studies in people are registered, but neither has posted results. Ask the clinician what they base their advice on."
+    },
+    {
+      "file": "films/bpc-157-prescription/scene-4-70d5d2ce7a8e.mp3",
+      "seconds": 20.688,
+      "text": "Three questions before you pay a clinic. Is it BPC-157 alone? A blend with TB-500 in one vial falls outside the policy. Which licensed pharmacy makes it? And do you get your money back if the clinician says no? A vial sold for research use only has no clinician and no pharmacy behind it at all."
+    },
+    {
+      "file": "films/bpc-157-prescription/scene-5-059004330bb5.mp3",
+      "seconds": 9.768,
+      "text": "Every clinic's BPC-157 price, and how each one stands against that policy, is at PeptideCompare.co/bpc."
+    }
+  ]
+}

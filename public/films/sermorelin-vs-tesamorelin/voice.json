@@ -1,0 +1,35 @@
+{
+  "voiceModel": "aura-2-thalia-en",
+  "scenes": [
+    {
+      "file": "films/sermorelin-vs-tesamorelin/scene-0-ee00455ace73.mp3",
+      "seconds": 13.776,
+      "text": "Sermorelin or tesamorelin? Both are prescribed injections that act on the same signal, the one that tells your body to release growth hormone. The big difference is where each one stands with the FDA."
+    },
+    {
+      "file": "films/sermorelin-vs-tesamorelin/scene-1-fe2cd99486eb.mp3",
+      "seconds": 16.224,
+      "text": "Sermorelin was once an approved drug called Geref. It is no longer sold, but a licensed pharmacy can still compound sermorelin on prescription. Tesamorelin is approved today, as Egrifta, to reduce excess belly fat in adults with HIV and lipodystrophy."
+    },
+    {
+      "file": "films/sermorelin-vs-tesamorelin/scene-2-c38f6e6aa86a.mp3",
+      "seconds": 20.568,
+      "text": "Here is the catch with tesamorelin. Since March 2020 the FDA has counted it as a biologic, and it says pharmacies may not compound those. Still, 57 US telehealth clinics list a price for it. If a clinic offers you tesamorelin, ask whether it is Egrifta or a compounded version."
+    },
+    {
+      "file": "films/sermorelin-vs-tesamorelin/scene-3-dabaefd4ad77.mp3",
+      "seconds": 12.576,
+      "text": "On research, PubMed holds 9 clinical trials about sermorelin and 15 about tesamorelin. A count of trials doesn't say which one suits you. That is a question for a clinician."
+    },
+    {
+      "file": "films/sermorelin-vs-tesamorelin/scene-4-2d40b5af7d53.mp3",
+      "seconds": 17.136,
+      "text": "Sermorelin comes in more than one form. At the middle clinic, a month of injections is 183 dollars, tablets are 159, and troches, which dissolve in your mouth, are 148. The form changes the price, so ask which one a clinic is quoting."
+    },
+    {
+      "file": "films/sermorelin-vs-tesamorelin/scene-5-cb5ec6808114.mp3",
+      "seconds": 7.104,
+      "text": "The two side by side, with each FDA record and every clinic's price, are at PeptideCompare.co/versus."
+    }
+  ]
+}

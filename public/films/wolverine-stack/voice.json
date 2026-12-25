@@ -1,0 +1,35 @@
+{
+  "voiceModel": "aura-2-thalia-en",
+  "scenes": [
+    {
+      "file": "films/wolverine-stack/scene-0-e0c6d753fca0.mp3",
+      "seconds": 16.296,
+      "text": "What is the Wolverine peptide stack? It is BPC-157 and TB-500 mixed in one vial. 43 US online clinics list a price for it. But whether you get one vial or two makes a real difference."
+    },
+    {
+      "file": "films/wolverine-stack/scene-1-8513d80751d9.mp3",
+      "seconds": 23.784,
+      "text": "On December 23, 2026, the US health department, HHS, said it does not intend to act against licensed pharmacies that make BPC-157 or TB-500 on prescription. But only with one active ingredient. Mixed together in one vial, they fall outside that policy. And neither one is FDA-approved."
+    },
+    {
+      "file": "films/wolverine-stack/scene-2-8c3e3faa39a9.mp3",
+      "seconds": 17.928,
+      "text": "You will see two more names. GLOW is the same pair with GHK-Cu added. KLOW is GLOW with KPV added. The name doesn't tell you the strength: each clinic chooses how much of each peptide goes in. And as blends, all three fall outside the policy."
+    },
+    {
+      "file": "films/wolverine-stack/scene-3-c3a2e6d7f3b6.mp3",
+      "seconds": 18.744,
+      "text": "Does the blend save money? At the lowest prices we found, hardly. The Wolverine blend starts at about 160 dollars for 30 days, and the two bought apart come to about 164. But at one and the same clinic it does: of the 24 clinics that sell both ways, the blend was cheaper at every one."
+    },
+    {
+      "file": "films/wolverine-stack/scene-4-2a763e1450ac.mp3",
+      "seconds": 14.184,
+      "text": "Three questions for the clinic. Is it one vial or two? How much of each peptide is in it? And how many days does it last? Whether you should take either one is a question for the clinician who prescribes it."
+    },
+    {
+      "file": "films/wolverine-stack/scene-5-2cdaf4d5d3ac.mp3",
+      "seconds": 7.368,
+      "text": "Every clinic's price, as a blend and as two vials, is at PeptideCompare.co/wolverine."
+    }
+  ]
+}

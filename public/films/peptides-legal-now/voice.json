@@ -1,0 +1,35 @@
+{
+  "voiceModel": "aura-2-thalia-en",
+  "scenes": [
+    {
+      "file": "films/peptides-legal-now/scene-0-2d6d116763ef.mp3",
+      "seconds": 12.288,
+      "text": "Are peptides legal now? On December 23, 2026, the US health department published its final policy on six of them. Here is what it lets a pharmacy make, and what it does not mean."
+    },
+    {
+      "file": "films/peptides-legal-now/scene-1-863e58cff04d.mp3",
+      "seconds": 22.536,
+      "text": "The six are BPC-157, TB-500, MOTS-c, epitalon, semax and KPV, and each is covered only in certain forms. TB-500, MOTS-c and epitalon as an injection. Semax as a nasal spray. KPV by mouth or on the skin, but not as an injection."
+    },
+    {
+      "file": "films/peptides-legal-now/scene-2-862ee61b7393.mp3",
+      "seconds": 21.216,
+      "text": "It is narrower than it sounds. The health department, HHS, does not intend to act against a licensed pharmacy that makes one of the six on prescription, within set limits. That is not FDA approval. The FDA has not checked that any of them is safe, or that it works, and HHS can take the policy back."
+    },
+    {
+      "file": "films/peptides-legal-now/scene-3-78117f905cec.mp3",
+      "seconds": 23.256,
+      "text": "Four things you can check yourself. One active ingredient, because a blend falls outside, even BPC-157 with TB-500. A prescription in your own name, filled by a licensed pharmacy. A plain syringe, not a pre-filled pen. And a label that names the pharmacy, the maker of the ingredient, the lot number and a use-by date."
+    },
+    {
+      "file": "films/peptides-legal-now/scene-4-e23f9f662ddd.mp3",
+      "seconds": 20.376,
+      "text": "It does not cover vials sold for research use only. No prescription and no US pharmacy stand behind those. CJC-1295 and ipamorelin are out too: in December the FDA proposed to keep both off its list. Sermorelin, PT-141 and NAD+ never needed this policy, because they have routes of their own."
+    },
+    {
+      "file": "films/peptides-legal-now/scene-5-07a59fb20973.mp3",
+      "seconds": 8.256,
+      "text": "To see where each peptide stands today, with the FDA record it rests on, go to PeptideCompare.co/rules."
+    }
+  ]
+}

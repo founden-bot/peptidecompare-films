@@ -1,0 +1,35 @@
+{
+  "voiceModel": "aura-2-thalia-en",
+  "scenes": [
+    {
+      "file": "films/hims-peptides/scene-0-37dabd875a6e.mp3",
+      "seconds": 14.064,
+      "text": "Does Hims sell peptides? Yes, since November 18, 2026, under the name Peptides+. But the price on the product card is not the whole price, and BPC-157 is not on sale there yet."
+    },
+    {
+      "file": "films/hims-peptides/scene-1-c38ace74edb2.mp3",
+      "seconds": 14.688,
+      "text": "When we read its pages on December 23, Hims sold sermorelin, NAD+ and glutathione, all three as injections. BPC-157 and TB-500 were both marked coming soon, with no date."
+    },
+    {
+      "file": "films/hims-peptides/scene-2-2ef202200c97.mp3",
+      "seconds": 20.856,
+      "text": "At Hims you pay twice. Sermorelin or NAD+ starts at 149 dollars a month. A membership called Care+ is 49 more, and Hims says the medicine is not available without it. So a month starts at 198 dollars. The membership does include up to two at-home blood tests a year."
+    },
+    {
+      "file": "films/hims-peptides/scene-3-b88dd36f535c.mp3",
+      "seconds": 18.456,
+      "text": "Across the US clinics we list, the middle price is 181 dollars a month for sermorelin and 166 for NAD+. So Hims is above the middle on both. It does not say how many milligrams or how many days one payment covers, so ask that before you compare."
+    },
+    {
+      "file": "films/hims-peptides/scene-4-7d087cc0452f.mp3",
+      "seconds": 18.936,
+      "text": "Hers sells the same three at the same prices. Ro shows no peptide therapy on the pages we read. And none of these is FDA-approved, at Hims or anywhere else. They are compounded, which means a pharmacy makes them to order. Hims says so itself."
+    },
+    {
+      "file": "films/hims-peptides/scene-5-9ddfeecf52eb.mp3",
+      "seconds": 5.928,
+      "text": "To see where each Hims price ranks among US clinics, go to PeptideCompare.co/hims."
+    }
+  ]
+}

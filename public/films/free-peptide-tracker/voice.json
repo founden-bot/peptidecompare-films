@@ -1,0 +1,35 @@
+{
+  "voiceModel": "aura-2-thalia-en",
+  "scenes": [
+    {
+      "file": "films/free-peptide-tracker/scene-0-45f61aa53b79.mp3",
+      "seconds": 9.144,
+      "text": "Here is a free peptide tracker spreadsheet. You write down each dose. It counts what is left in the vial, and names the day to ask your clinic for a refill."
+    },
+    {
+      "file": "films/free-peptide-tracker/scene-1-c2aae7216c0c.mp3",
+      "seconds": 22.296,
+      "text": "Start on the sheet called Vials. Write the treatment, the day you opened it, how many doses it holds, and how many days lie between them. In this example, a vial of 30 daily doses opened on December 1 has 6 doses left. The last one is on December 30, and the day to ask for a refill is December 23."
+    },
+    {
+      "file": "films/free-peptide-tracker/scene-2-5699e64e3690.mp3",
+      "seconds": 16.248,
+      "text": "Then add a line on the sheet called Doses each time you take one. The date, the time, the spot, and anything you noticed. Each line takes one dose off the vial. And you have a record to show your clinician at a check-in."
+    },
+    {
+      "file": "films/free-peptide-tracker/scene-3-960f876dcc64.mp3",
+      "seconds": 15.168,
+      "text": "It also works out what you pay a month, from what the vial cost and how long it lasted. If you prefer paper, there is a one-page log to print. What it won't do is calculate a dose, or how to mix a vial. Those are for your clinician or pharmacist."
+    },
+    {
+      "file": "films/free-peptide-tracker/scene-4-e14deb3d0945.mp3",
+      "seconds": 14.016,
+      "text": "Three things before you ask for a refill. Check the use-by date, because it can come before your last dose. Allow a week for the pharmacy to ship, which the refill day already does. And look at what other clinics charge today for the same treatment."
+    },
+    {
+      "file": "films/free-peptide-tracker/scene-5-4056be42057d.mp3",
+      "seconds": 6.408,
+      "text": "Download it free, with no email and no account, at PeptideCompare.co/tracker."
+    }
+  ]
+}
