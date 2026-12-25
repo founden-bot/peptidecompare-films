@@ -1,0 +1,141 @@
+{
+  "slug": "wolverine-stack",
+  "readOn": "2026-12-25",
+  "page": "/prices/wolverine-vs-glow-vs-klow",
+  "short": "wolverine",
+  "stamp": "Read on US clinics' own pages, Dec 24, 2026",
+  "thumb": {
+    "big": "Wolverine stack",
+    "small": "One vial or two?"
+  },
+  "shorts": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "What the Wolverine stack is",
+      "kind": "title",
+      "kicker": "BPC-157 + TB-500",
+      "title": "What is the Wolverine stack?",
+      "sub": "What is in it, what it costs, and why one vial or two makes a difference",
+      "narration": "What is the Wolverine peptide stack? It is BPC-157 and TB-500 mixed in one vial. 43 US online clinics list a price for it. But whether you get one vial or two makes a real difference."
+    },
+    {
+      "chapter": "One vial or two",
+      "kind": "versus",
+      "heading": "BPC-157 and TB-500 on prescription",
+      "left": {
+        "value": "Two vials",
+        "label": "Each one is judged on its own, and HHS's policy can cover both",
+        "note": "Final policy of December 23, 2026",
+        "tone": "main"
+      },
+      "right": {
+        "value": "One vial",
+        "label": "A blend falls outside: the policy covers one active ingredient",
+        "note": "Neither way is FDA-approved",
+        "tone": "plain"
+      },
+      "narration": "On December 23, 2026, the US health department, HHS, said it does not intend to act against licensed pharmacies that make BPC-157 or TB-500 on prescription. But only with one active ingredient. Mixed together in one vial, they fall outside that policy. And neither one is FDA-approved."
+    },
+    {
+      "chapter": "Wolverine, GLOW and KLOW",
+      "kind": "list",
+      "heading": "Three names for three blends",
+      "rows": [
+        {
+          "mark": "Two",
+          "label": "Wolverine",
+          "note": "BPC-157 and TB-500"
+        },
+        {
+          "mark": "Three",
+          "label": "GLOW",
+          "note": "The same two, and GHK-Cu"
+        },
+        {
+          "mark": "Four",
+          "label": "KLOW",
+          "note": "GLOW, and KPV"
+        }
+      ],
+      "narration": "You will see two more names. GLOW is the same pair with GHK-Cu added. KLOW is GLOW with KPV added. The name doesn't tell you the strength: each clinic chooses how much of each peptide goes in. And as blends, all three fall outside the policy."
+    },
+    {
+      "chapter": "What each way costs",
+      "kind": "bars",
+      "heading": "Lowest prices, per 30 days",
+      "caption": "Read on the clinics' own pages by December 24, 2026",
+      "unit": "US dollars per 30 days. One vial and two need not hold the same amounts.",
+      "bars": [
+        {
+          "label": "Wolverine, one vial",
+          "value": 160,
+          "display": "$160",
+          "tone": "plain"
+        },
+        {
+          "label": "BPC-157 and TB-500, apart",
+          "note": "The lowest price of each",
+          "value": 164,
+          "display": "$164",
+          "tone": "main"
+        }
+      ],
+      "narration": "Does the blend save money? At the lowest prices we found, hardly. The Wolverine blend starts at about 160 dollars for 30 days, and the two bought apart come to about 164. But at one and the same clinic it does: of the 24 clinics that sell both ways, the blend was cheaper at every one."
+    },
+    {
+      "chapter": "What to ask a clinic",
+      "kind": "list",
+      "heading": "Ask before you pay",
+      "rows": [
+        {
+          "mark": "1",
+          "label": "One vial or two?",
+          "note": "It decides whether the policy covers it"
+        },
+        {
+          "mark": "2",
+          "label": "How much of each peptide?",
+          "note": "The name alone doesn't say"
+        },
+        {
+          "mark": "3",
+          "label": "How many days does it last?",
+          "note": "Without that, two prices don't compare"
+        }
+      ],
+      "narration": "Three questions for the clinic. Is it one vial or two? How much of each peptide is in it? And how many days does it last? Whether you should take either one is a question for the clinician who prescribes it."
+    },
+    {
+      "chapter": "Every clinic's price",
+      "kind": "outro",
+      "url": "peptidecompare.co/wolverine",
+      "line": "Every clinic's price, blended and apart",
+      "lines": [
+        "Prescription required. Compounded medicines are not FDA-approved.",
+        "We publish prices and public records. We don't prescribe or sell medicine."
+      ],
+      "narration": "Every clinic's price, as a blend and as two vials, is at PeptideCompare.co/wolverine."
+    }
+  ],
+  "youtube": {
+    "title": "Wolverine Peptide Stack: BPC-157 and TB-500 in One Vial or Two?",
+    "shortsTitle": "Wolverine Stack: Why One Vial or Two Matters",
+    "description": "The Wolverine stack is BPC-157 and TB-500 in one vial, priced by 43 US online clinics. The US health department's policy of December 23, 2026 covers products with one active ingredient, so a blend falls outside it, while two separate vials are each judged on their own. The lowest blend comes to about $160 per 30 days, the two bought apart to about $164. Neither peptide is FDA-approved, and a prescription is required. Prices read by December 24, 2026.\n\n{chapters}\n\nThis is price and regulatory information, not medical advice. A licensed clinician decides whether a treatment is right for you. Narrated with a synthetic voice.\n\nEvery clinic's price, blended and apart:\n{link}",
+    "tags": [
+      "wolverine stack",
+      "wolverine peptide stack",
+      "bpc 157 tb 500",
+      "bpc 157 and tb 500 blend",
+      "glow peptide",
+      "klow peptide",
+      "glow vs klow",
+      "peptide stack",
+      "tb 500"
+    ]
+  }
+}

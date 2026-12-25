@@ -1,0 +1,122 @@
+{
+  "slug": "nad-spray-vs-injection",
+  "readOn": "2026-12-25",
+  "page": "/prices/nad-plus",
+  "short": "nad",
+  "stamp": "Read on US clinics' own pages, Dec 2026",
+  "thumb": {
+    "big": "Spray or shot?",
+    "small": "NAD+ prices compared"
+  },
+  "shorts": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "Spray or injection",
+      "kind": "title",
+      "kicker": "Prescribed NAD+",
+      "title": "NAD+ nasal spray vs injection",
+      "sub": "What each costs a month, how long a vial lasts, and what the FDA says",
+      "narration": "NAD+ nasal spray or injection? Both need a prescription, neither is FDA-approved, and on price they are closer than you might expect."
+    },
+    {
+      "chapter": "The middle price",
+      "kind": "versus",
+      "heading": "At the middle clinic, a month",
+      "left": {
+        "value": "$159",
+        "label": "NAD+ nasal spray",
+        "note": "The middle of 156 clinics",
+        "tone": "plain"
+      },
+      "right": {
+        "value": "$179",
+        "label": "NAD+ injection",
+        "note": "The middle of 338 clinics",
+        "tone": "main"
+      },
+      "narration": "At the middle clinic, a month of NAD+ nasal spray is 159 dollars, and a month of injections is 179. That is 20 dollars apart."
+    },
+    {
+      "chapter": "The lowest price",
+      "kind": "versus",
+      "heading": "The lowest price a month",
+      "left": {
+        "value": "$23",
+        "label": "NAD+ nasal spray, from",
+        "note": "$23.14, on the clinic's page Dec 24, 2026",
+        "tone": "plain"
+      },
+      "right": {
+        "value": "$69",
+        "label": "NAD+ injection",
+        "note": "On the clinic's page Dec 24, 2026",
+        "tone": "main"
+      },
+      "narration": "The lowest prices are further apart. A spray starts at about 23 dollars a month, and an injection at 69. Both were on the clinics' own pages on December 24."
+    },
+    {
+      "chapter": "How long a vial lasts",
+      "kind": "stat",
+      "heading": "How long a 1,000 mg vial of NAD+ lasts",
+      "value": "A month",
+      "label": "is what 36 of 38 clinics say, among those that state it",
+      "range": "The full range runs from 28 to 77 days, so ask what one price covers.",
+      "narration": "A price only compares if you know how long it lasts. Of 38 clinics that state it for a thousand milligram vial of NAD+, 36 say about a month. The full range runs from 28 to 77 days. So ask how many milligrams you get, and how many days that covers."
+    },
+    {
+      "chapter": "What the FDA says",
+      "kind": "list",
+      "heading": "NAD+ and the FDA",
+      "rows": [
+        {
+          "mark": "Now",
+          "label": "Under review",
+          "note": "The FDA doesn't act against pharmacies that make it"
+        },
+        {
+          "mark": "2017",
+          "label": "Advisers voted 7 to 1",
+          "note": "Against adding it to the permitted list"
+        },
+        {
+          "mark": "Never",
+          "label": "Approved",
+          "note": "No NAD+ product, in any form",
+          "off": true
+        }
+      ],
+      "narration": "Where does NAD+ stand with the FDA? It is under review, and in the meantime the agency does not act against pharmacies that make it on prescription. In 2017 the FDA's outside advisers voted 7 to 1 against adding it to the permitted list. No final rule has followed."
+    },
+    {
+      "chapter": "Every NAD+ price",
+      "kind": "outro",
+      "url": "peptidecompare.co/nad",
+      "line": "Every NAD+ price, by form",
+      "lines": [
+        "Prescription required. Compounded medicines are not FDA-approved.",
+        "We publish prices and public records. We don't prescribe or sell medicine."
+      ],
+      "narration": "Every clinic's NAD+ price, by form, is at PeptideCompare.co/nad."
+    }
+  ],
+  "youtube": {
+    "title": "NAD+ Nasal Spray vs Injection: What Each Costs a Month at US Clinics",
+    "shortsTitle": "NAD+ Nasal Spray vs Injection: $159 or $179 a Month?",
+    "description": "Prescribed NAD+ as a nasal spray and as an injection, priced on US clinics' own pages in December 2026. The middle clinic charges $159 a month for the spray and $179 for injections; the lowest are $23.14 and $69. Of 38 clinics that state how long a 1,000 mg vial lasts, 36 say about a month. NAD+ is not FDA-approved in any form, and a prescription is required.\n\n{chapters}\n\nThis is price and regulatory information, not medical advice. A licensed clinician decides whether a treatment is right for you. Narrated with a synthetic voice.\n\nEvery clinic's NAD+ price by form:\n{link}",
+    "tags": [
+      "nad nasal spray vs injection",
+      "nad injections cost",
+      "nad nasal spray",
+      "nad injections",
+      "nad plus",
+      "nad injections at home",
+      "nad shots cost",
+      "nad peptide"
+    ]
+  }
+}

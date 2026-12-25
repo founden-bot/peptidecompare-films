@@ -1,0 +1,133 @@
+{
+  "slug": "bpc-157-prescription",
+  "readOn": "2026-12-25",
+  "page": "/prices/bpc-157",
+  "short": "bpc",
+  "stamp": "Read on US clinics' own pages, Dec 24, 2026",
+  "thumb": {
+    "big": "BPC-157 cost",
+    "small": "With a prescription"
+  },
+  "shorts": [
+    0,
+    2,
+    3,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "Can you get it prescribed?",
+      "kind": "title",
+      "kicker": "BPC-157",
+      "title": "Can you get BPC-157 on prescription?",
+      "sub": "What US clinics charge, what the policy allows, and how much research there is",
+      "narration": "Can you get BPC-157 with a prescription in the US? Yes. 146 online clinics list a price for it. Here is what a month costs, what changed in December, and how much research there is."
+    },
+    {
+      "chapter": "What changed on December 23",
+      "kind": "versus",
+      "heading": "What changed on December 23, 2026",
+      "left": {
+        "value": "Tolerated",
+        "label": "HHS does not intend to act against licensed pharmacies that make BPC-157 on prescription",
+        "note": "As an injection, by mouth or on the skin, within set limits",
+        "tone": "main"
+      },
+      "right": {
+        "value": "Not approved",
+        "label": "No FDA-approved drug contains BPC-157",
+        "note": "HHS can take the policy back",
+        "tone": "plain"
+      },
+      "narration": "What changed? On December 23, 2026, the US health department, HHS, said it does not intend to act against licensed pharmacies that make BPC-157 on prescription. As an injection, by mouth, or on the skin. That is not FDA approval, and HHS can take the policy back."
+    },
+    {
+      "chapter": "What a month costs",
+      "kind": "bars",
+      "heading": "BPC-157, a month",
+      "caption": "Read on the clinics' own pages by December 24, 2026",
+      "unit": "US dollars a month, paid in cash. The lowest is $149 for 42 days, counted per month.",
+      "bars": [
+        {
+          "label": "Middle clinic, any form",
+          "value": 192,
+          "display": "$192",
+          "tone": "main"
+        },
+        {
+          "label": "Middle clinic, capsules",
+          "value": 181,
+          "display": "$181",
+          "tone": "plain"
+        },
+        {
+          "label": "Lowest we found",
+          "note": "An injection",
+          "value": 106,
+          "display": "$106",
+          "tone": "plain"
+        }
+      ],
+      "narration": "What does a month of BPC-157 cost? At the middle clinic, about 192 dollars. Capsules alone are about 181. The lowest price we found comes to about 106 a month, because 149 dollars there covers 42 days. So always ask how many days one payment lasts."
+    },
+    {
+      "chapter": "How much research there is",
+      "kind": "stat",
+      "heading": "BPC-157 research in people",
+      "value": "0",
+      "label": "clinical trials among the 236 papers about BPC-157 in PubMed",
+      "range": "104 of the 236 are studies in animals only. Two studies in people are registered, with no results posted. Counted December 24, 2026.",
+      "narration": "How much research is there on BPC-157? PubMed, the US government's library of medical papers, lists 236. 104 of them are studies in animals only, and none is a clinical trial. Two studies in people are registered, but neither has posted results. Ask the clinician what they base their advice on."
+    },
+    {
+      "chapter": "Before you pay",
+      "kind": "list",
+      "heading": "Before you pay a clinic",
+      "rows": [
+        {
+          "mark": "1",
+          "label": "Is it BPC-157 alone?",
+          "note": "A blend with TB-500 falls outside the policy"
+        },
+        {
+          "mark": "2",
+          "label": "Which pharmacy makes it?",
+          "note": "It should be a licensed US pharmacy, named on the label"
+        },
+        {
+          "mark": "3",
+          "label": "What if the answer is no?",
+          "note": "Do you get your money back?"
+        }
+      ],
+      "narration": "Three questions before you pay a clinic. Is it BPC-157 alone? A blend with TB-500 in one vial falls outside the policy. Which licensed pharmacy makes it? And do you get your money back if the clinician says no? A vial sold for research use only has no clinician and no pharmacy behind it at all."
+    },
+    {
+      "chapter": "Every clinic's price",
+      "kind": "outro",
+      "url": "peptidecompare.co/bpc",
+      "line": "Every clinic's price for BPC-157",
+      "lines": [
+        "Prescription required. Compounded medicines are not FDA-approved.",
+        "We publish prices and public records. We don't prescribe or sell medicine."
+      ],
+      "narration": "Every clinic's BPC-157 price, and how each one stands against that policy, is at PeptideCompare.co/bpc."
+    }
+  ],
+  "youtube": {
+    "title": "BPC-157 With a Prescription: What It Costs a Month, and What Changed in December",
+    "shortsTitle": "BPC-157 With a Prescription: What a Month Costs",
+    "description": "146 US online clinics list a price for prescribed BPC-157. The middle clinic charges about $192 a month; the lowest comes to about $106 ($149 for 42 days). Since December 23, 2026 the US health department (HHS) does not intend to act against licensed pharmacies that make it on prescription, as an injection, by mouth or on the skin. It is not FDA-approved. PubMed lists 236 papers about BPC-157 and none is a clinical trial (counted December 24, 2026).\n\n{chapters}\n\nThis is price and regulatory information, not medical advice. A licensed clinician decides whether a treatment is right for you. Narrated with a synthetic voice.\n\nEvery clinic's BPC-157 price:\n{link}",
+    "tags": [
+      "bpc 157",
+      "bpc 157 prescription",
+      "bpc 157 cost",
+      "bpc 157 legal",
+      "bpc 157 injection",
+      "bpc 157 capsules",
+      "bpc 157 clinic online",
+      "bpc 157 research",
+      "bpc 157 fda"
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "peptides-legal-now",
+  "readOn": "2026-12-25",
+  "page": "/compounds",
+  "short": "rules",
+  "stamp": "HHS policy of Dec 23, 2026",
+  "thumb": {
+    "big": "Legal now?",
+    "small": "6 peptides, new US policy"
+  },
+  "shorts": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "What changed on December 23",
+      "kind": "title",
+      "kicker": "BPC-157, TB-500 and four more",
+      "title": "Are peptides legal now?",
+      "sub": "What the final US policy of December 23, 2026 allows, and what it does not",
+      "narration": "Are peptides legal now? On December 23, 2026, the US health department published its final policy on six of them. Here is what it lets a pharmacy make, and what it does not mean."
+    },
+    {
+      "chapter": "The six peptides and their forms",
+      "kind": "list",
+      "heading": "Six peptides, only in these forms",
+      "caption": "HHS final policy, December 23, 2026",
+      "rows": [
+        {
+          "mark": "1",
+          "label": "BPC-157",
+          "note": "Injection, by mouth or on the skin"
+        },
+        {
+          "mark": "2",
+          "label": "TB-500",
+          "note": "Injection only"
+        },
+        {
+          "mark": "3",
+          "label": "MOTS-c",
+          "note": "Injection only"
+        },
+        {
+          "mark": "4",
+          "label": "Epitalon",
+          "note": "Injection only, in courses that end"
+        },
+        {
+          "mark": "5",
+          "label": "Semax",
+          "note": "Nasal spray only"
+        },
+        {
+          "mark": "6",
+          "label": "KPV",
+          "note": "By mouth or on the skin, not injected"
+        }
+      ],
+      "narration": "The six are BPC-157, TB-500, MOTS-c, epitalon, semax and KPV, and each is covered only in certain forms. TB-500, MOTS-c and epitalon as an injection. Semax as a nasal spray. KPV by mouth or on the skin, but not as an injection."
+    },
+    {
+      "chapter": "What the policy does not mean",
+      "kind": "versus",
+      "heading": "What it says, and what it doesn't",
+      "left": {
+        "value": "Tolerated",
+        "label": "HHS does not intend to act against a licensed pharmacy that makes one on prescription",
+        "note": "Within set limits, and HHS can take it back",
+        "tone": "main"
+      },
+      "right": {
+        "value": "Not approved",
+        "label": "The FDA has not checked that any of the six is safe or works",
+        "note": "The law itself did not change",
+        "tone": "plain"
+      },
+      "narration": "It is narrower than it sounds. The health department, HHS, does not intend to act against a licensed pharmacy that makes one of the six on prescription, within set limits. That is not FDA approval. The FDA has not checked that any of them is safe, or that it works, and HHS can take the policy back."
+    },
+    {
+      "chapter": "Four things you can check yourself",
+      "kind": "list",
+      "heading": "Four things you can check",
+      "rows": [
+        {
+          "mark": "1",
+          "label": "One active ingredient",
+          "note": "A blend falls outside, even BPC-157 with TB-500"
+        },
+        {
+          "mark": "2",
+          "label": "A prescription in your name",
+          "note": "Filled by a licensed pharmacy"
+        },
+        {
+          "mark": "3",
+          "label": "A plain syringe",
+          "note": "Not a pre-filled pen"
+        },
+        {
+          "mark": "4",
+          "label": "A full label",
+          "note": "The pharmacy, the ingredient's maker, lot and use-by date"
+        }
+      ],
+      "narration": "Four things you can check yourself. One active ingredient, because a blend falls outside, even BPC-157 with TB-500. A prescription in your own name, filled by a licensed pharmacy. A plain syringe, not a pre-filled pen. And a label that names the pharmacy, the maker of the ingredient, the lot number and a use-by date."
+    },
+    {
+      "chapter": "What the policy leaves out",
+      "kind": "list",
+      "heading": "Not part of this policy",
+      "rows": [
+        {
+          "mark": "Outside",
+          "label": "Research use only vials",
+          "note": "No prescription and no US pharmacy behind them",
+          "off": true
+        },
+        {
+          "mark": "Outside",
+          "label": "CJC-1295, ipamorelin",
+          "note": "The FDA proposed in December to keep them off its list",
+          "off": true
+        },
+        {
+          "mark": "Own route",
+          "label": "Sermorelin, PT-141",
+          "note": "Ingredients of drugs the FDA has approved"
+        },
+        {
+          "mark": "Own route",
+          "label": "NAD+",
+          "note": "The FDA tolerates it while it reviews it"
+        }
+      ],
+      "narration": "It does not cover vials sold for research use only. No prescription and no US pharmacy stand behind those. CJC-1295 and ipamorelin are out too: in December the FDA proposed to keep both off its list. Sermorelin, PT-141 and NAD+ never needed this policy, because they have routes of their own."
+    },
+    {
+      "chapter": "Every peptide's status",
+      "kind": "outro",
+      "url": "peptidecompare.co/rules",
+      "line": "Where every peptide stands today",
+      "lines": [
+        "Prescription required. Compounded medicines are not FDA-approved.",
+        "We publish prices and public records. We don't prescribe or sell medicine."
+      ],
+      "narration": "To see where each peptide stands today, with the FDA record it rests on, go to PeptideCompare.co/rules."
+    }
+  ],
+  "youtube": {
+    "title": "Are Peptides Legal Now? The December 23 Policy on BPC-157, TB-500 and 4 More",
+    "shortsTitle": "Are Peptides Legal Now? BPC-157, TB-500 and 4 More",
+    "description": "On December 23, 2026 the US Department of Health and Human Services (HHS) published its final policy on six peptides: BPC-157, TB-500, MOTS-c, epitalon, semax and KPV. HHS does not intend to act against licensed US pharmacies that make them on prescription, in certain forms and within set limits. None of the six is FDA-approved, and HHS says it may revisit the policy.\n\nSource: Federal Register document 2026-26219 and the final policy on hhs.gov, read December 23, 2026.\n\n{chapters}\n\nThis is price and regulatory information, not medical advice. A licensed clinician decides whether a treatment is right for you. Narrated with a synthetic voice.\n\nWhere every peptide stands with the FDA:\n{link}",
+    "tags": [
+      "are peptides legal",
+      "bpc 157 legal",
+      "peptides fda 2026",
+      "hhs peptide policy",
+      "rfk peptides",
+      "tb 500",
+      "mots c",
+      "semax",
+      "kpv peptide",
+      "compounded peptides"
+    ]
+  }
+}

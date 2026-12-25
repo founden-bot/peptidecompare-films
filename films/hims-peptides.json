@@ -1,0 +1,166 @@
+{
+  "slug": "hims-peptides",
+  "readOn": "2026-12-25",
+  "page": "/clinics/hims",
+  "short": "hims",
+  "stamp": "Read on Hims' own pages, Dec 23, 2026",
+  "thumb": {
+    "big": "Hims peptides",
+    "small": "What they really cost"
+  },
+  "shorts": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "Does Hims sell peptides?",
+      "kind": "title",
+      "kicker": "Hims Peptides+",
+      "title": "Does Hims sell peptides?",
+      "sub": "What is on sale, what a month costs, and what is still coming soon",
+      "narration": "Does Hims sell peptides? Yes, since November 18, 2026, under the name Peptides+. But the price on the product card is not the whole price, and BPC-157 is not on sale there yet."
+    },
+    {
+      "chapter": "What Hims sells now",
+      "kind": "list",
+      "heading": "On Hims Peptides+",
+      "caption": "Read on its own page, December 23, 2026",
+      "rows": [
+        {
+          "mark": "On sale",
+          "label": "Sermorelin",
+          "note": "Injection"
+        },
+        {
+          "mark": "On sale",
+          "label": "NAD+",
+          "note": "Injection"
+        },
+        {
+          "mark": "On sale",
+          "label": "Glutathione",
+          "note": "Injection"
+        },
+        {
+          "mark": "Not yet",
+          "label": "BPC-157",
+          "note": "\"Coming Soon\", no date",
+          "off": true
+        },
+        {
+          "mark": "Not yet",
+          "label": "TB-500",
+          "note": "\"Coming Soon\", no date",
+          "off": true
+        }
+      ],
+      "narration": "When we read its pages on December 23, Hims sold sermorelin, NAD+ and glutathione, all three as injections. BPC-157 and TB-500 were both marked coming soon, with no date."
+    },
+    {
+      "chapter": "What a month really costs",
+      "kind": "versus",
+      "heading": "Sermorelin or NAD+ at Hims, a month",
+      "left": {
+        "value": "$149",
+        "label": "On the product card",
+        "note": "\"From\", for the medicine alone",
+        "tone": "plain"
+      },
+      "right": {
+        "value": "$198",
+        "label": "With Care+, the membership it requires",
+        "note": "$49 a month, or $588 for a year upfront",
+        "tone": "main"
+      },
+      "narration": "At Hims you pay twice. Sermorelin or NAD+ starts at 149 dollars a month. A membership called Care+ is 49 more, and Hims says the medicine is not available without it. So a month starts at 198 dollars. The membership does include up to two at-home blood tests a year."
+    },
+    {
+      "chapter": "Next to other clinics",
+      "kind": "bars",
+      "heading": "Next to the middle clinic",
+      "caption": "Per month, December 25, 2026. Hims with its membership.",
+      "unit": "US dollars a month. Hims does not say how much medicine one month holds.",
+      "bars": [
+        {
+          "label": "Sermorelin at Hims",
+          "value": 198,
+          "display": "$198",
+          "tone": "main"
+        },
+        {
+          "label": "Sermorelin, middle clinic",
+          "value": 181,
+          "display": "$181",
+          "tone": "plain"
+        },
+        {
+          "label": "NAD+ at Hims",
+          "value": 198,
+          "display": "$198",
+          "tone": "main"
+        },
+        {
+          "label": "NAD+, middle clinic",
+          "value": 166,
+          "display": "$166",
+          "tone": "plain"
+        }
+      ],
+      "narration": "Across the US clinics we list, the middle price is 181 dollars a month for sermorelin and 166 for NAD+. So Hims is above the middle on both. It does not say how many milligrams or how many days one payment covers, so ask that before you compare."
+    },
+    {
+      "chapter": "Hers, Ro and FDA approval",
+      "kind": "list",
+      "heading": "Also good to know",
+      "rows": [
+        {
+          "mark": "Hers",
+          "label": "Same three, same prices",
+          "note": "With the same membership"
+        },
+        {
+          "mark": "Ro",
+          "label": "No peptide therapy",
+          "note": "None on the pages we read",
+          "off": true
+        },
+        {
+          "mark": "FDA",
+          "label": "Not approved",
+          "note": "Hims says so itself: they are compounded",
+          "off": true
+        }
+      ],
+      "narration": "Hers sells the same three at the same prices. Ro shows no peptide therapy on the pages we read. And none of these is FDA-approved, at Hims or anywhere else. They are compounded, which means a pharmacy makes them to order. Hims says so itself."
+    },
+    {
+      "chapter": "Where Hims ranks",
+      "kind": "outro",
+      "url": "peptidecompare.co/hims",
+      "line": "Where each Hims price ranks",
+      "lines": [
+        "Prescription required. Compounded medicines are not FDA-approved.",
+        "We publish prices and public records. We don't prescribe or sell medicine."
+      ],
+      "narration": "To see where each Hims price ranks among US clinics, go to PeptideCompare.co/hims."
+    }
+  ],
+  "youtube": {
+    "title": "Does Hims Sell Peptides? What Peptides+ Really Costs, and the BPC-157 Wait",
+    "shortsTitle": "Hims Peptides: $149 on the Card, $198 With the Membership",
+    "description": "Hims opened Peptides+ on November 18, 2026. On December 23 it sold sermorelin, NAD+ and glutathione injections. Sermorelin or NAD+ is from $149 a month for the medicine plus $49 a month for the Care+ membership it requires, so from $198. BPC-157 and TB-500 were marked \"Coming Soon\". These compounded treatments are not FDA-approved. We are not connected with Hims.\n\n{chapters}\n\nThis is price and regulatory information, not medical advice. A licensed clinician decides whether a treatment is right for you. Narrated with a synthetic voice.\n\nWhere each Hims price ranks among US clinics:\n{link}",
+    "tags": [
+      "hims peptides",
+      "hims peptides review",
+      "hims sermorelin",
+      "hims nad",
+      "hims bpc 157",
+      "peptides plus hims",
+      "hers peptides",
+      "does hims sell peptides"
+    ]
+  }
+}

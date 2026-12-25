@@ -1,0 +1,53 @@
+# Draws films and their Shorts on GitHub's machines (scripts/render-away.sh sends them and brings the files back).
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      slugs: { description: 'JSON list of film slugs', required: true }
+      tag: { description: 'release the files go to', required: true }
+      parts: { description: 'JSON list of stills, landscape, vertical, thumb', required: true }
+permissions: { contents: write }
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes "Rendered files" --latest=false
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ inputs.tag }}' }
+  draw:
+    needs: open
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        slug: ${{ fromJSON(inputs.slugs) }}
+        part: ${{ fromJSON(inputs.parts) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: npx remotion browser ensure
+      - run: if [ "$PART" = stills ]; then node scripts/stills.mjs "$SLUG"; else node scripts/render.mjs "$SLUG" --only "$PART"; fi
+        env: { SLUG: '${{ matrix.slug }}', PART: '${{ matrix.part }}' }
+      - name: hand the files over
+        run: |
+          cd "out/$SLUG"
+          if [ "$PART" = stills ]; then tar czf "$SLUG-stills.tar.gz" proof-*.png; gh release upload "$TAG" "$SLUG-stills.tar.gz" --repo "$GITHUB_REPOSITORY" --clobber
+          else [ -f upload.json ] && mv upload.json "$SLUG-upload.json"; [ "$PART" = thumb ] || mv "$SLUG-upload.json" /tmp/; gh release upload "$TAG" * --repo "$GITHUB_REPOSITORY" --clobber; fi
+        env: { GH_TOKEN: '${{ github.token }}', SLUG: '${{ matrix.slug }}', PART: '${{ matrix.part }}', TAG: '${{ inputs.tag }}' }
+  # The channel's own two pictures, drawn with every proof run.
+  channel:
+    needs: open
+    if: contains(inputs.parts, 'stills')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: npx remotion browser ensure
+      - run: npx tsc --noEmit
+      - run: npx remotion still src/index.ts Avatar out/channel-avatar.png && npx remotion still src/index.ts Banner out/channel-banner.png
+      - run: gh release upload "$TAG" out/channel-avatar.png out/channel-banner.png --repo "$GITHUB_REPOSITORY" --clobber
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ inputs.tag }}' }

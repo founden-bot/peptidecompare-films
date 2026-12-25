@@ -1,0 +1,173 @@
+{
+  "slug": "free-peptide-tracker",
+  "readOn": "2026-12-25",
+  "page": "/peptide-tracker",
+  "short": "tracker",
+  "stamp": "Free, no email and no account",
+  "thumb": {
+    "big": "Free tracker",
+    "small": "Peptide log for Excel and Sheets"
+  },
+  "shorts": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "What it does",
+      "kind": "title",
+      "kicker": "Excel, Google Sheets, Numbers",
+      "title": "A free peptide tracker spreadsheet",
+      "sub": "It counts what is left in the vial, and names the day to ask for a refill",
+      "narration": "Here is a free peptide tracker spreadsheet. You write down each dose. It counts what is left in the vial, and names the day to ask your clinic for a refill."
+    },
+    {
+      "chapter": "The Vials sheet",
+      "kind": "sheet",
+      "heading": "Write each vial once",
+      "caption": "You fill in the white columns. The grey ones are counted for you.",
+      "tab": "Vials",
+      "columns": [
+        "Treatment",
+        "Opened on",
+        "Doses it holds",
+        "Days between",
+        "Doses left",
+        "Last dose on",
+        "Ask for a refill by"
+      ],
+      "counted": [
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          "Sermorelin",
+          "Dec 1",
+          "30",
+          "1",
+          "6",
+          "Dec 30",
+          "Dec 23"
+        ]
+      ],
+      "narration": "Start on the sheet called Vials. Write the treatment, the day you opened it, how many doses it holds, and how many days lie between them. In this example, a vial of 30 daily doses opened on December 1 has 6 doses left. The last one is on December 30, and the day to ask for a refill is December 23."
+    },
+    {
+      "chapter": "The Doses sheet",
+      "kind": "sheet",
+      "heading": "Add a line for each dose",
+      "caption": "Copy the dose from your prescription label.",
+      "tab": "Doses",
+      "columns": [
+        "Date",
+        "Time",
+        "Treatment",
+        "Dose, as on your label",
+        "Spot",
+        "Anything you noticed"
+      ],
+      "counted": [],
+      "cells": [
+        [
+          "Dec 23",
+          "9:00 PM",
+          "Sermorelin",
+          "As on the label",
+          "Belly, left",
+          ""
+        ],
+        [
+          "Dec 24",
+          "9:10 PM",
+          "Sermorelin",
+          "As on the label",
+          "Belly, right",
+          "Slept well"
+        ]
+      ],
+      "narration": "Then add a line on the sheet called Doses each time you take one. The date, the time, the spot, and anything you noticed. Each line takes one dose off the vial. And you have a record to show your clinician at a check-in."
+    },
+    {
+      "chapter": "What it leaves to your clinician",
+      "kind": "list",
+      "heading": "What it does, and what it won't",
+      "rows": [
+        {
+          "mark": "Yes",
+          "label": "Counts doses and days",
+          "note": "For every vial you have open"
+        },
+        {
+          "mark": "Yes",
+          "label": "Works out your cost a month",
+          "note": "From what you paid and how long it lasted"
+        },
+        {
+          "mark": "Yes",
+          "label": "Prints on one page",
+          "note": "A PDF log, one month at a time"
+        },
+        {
+          "mark": "No",
+          "label": "It won't calculate a dose",
+          "note": "Ask your clinician or pharmacist",
+          "off": true
+        }
+      ],
+      "narration": "It also works out what you pay a month, from what the vial cost and how long it lasted. If you prefer paper, there is a one-page log to print. What it won't do is calculate a dose, or how to mix a vial. Those are for your clinician or pharmacist."
+    },
+    {
+      "chapter": "Before you refill",
+      "kind": "list",
+      "heading": "Before you ask for a refill",
+      "rows": [
+        {
+          "mark": "1",
+          "label": "Check the use-by date",
+          "note": "It can come before the last dose"
+        },
+        {
+          "mark": "2",
+          "label": "Allow a week for shipping",
+          "note": "The refill day already does"
+        },
+        {
+          "mark": "3",
+          "label": "Look at today's prices",
+          "note": "The Prices sheet links to them"
+        }
+      ],
+      "narration": "Three things before you ask for a refill. Check the use-by date, because it can come before your last dose. Allow a week for the pharmacy to ship, which the refill day already does. And look at what other clinics charge today for the same treatment."
+    },
+    {
+      "chapter": "Where to download it",
+      "kind": "outro",
+      "url": "peptidecompare.co/tracker",
+      "line": "Free to download, no email needed",
+      "lines": [
+        "Prescription required. Compounded medicines are not FDA-approved.",
+        "We publish prices and public records. We don't prescribe or sell medicine."
+      ],
+      "narration": "Download it free, with no email and no account, at PeptideCompare.co/tracker."
+    }
+  ],
+  "youtube": {
+    "title": "Free Peptide Tracker Spreadsheet (Excel & Google Sheets): Doses Left and Refill Date",
+    "shortsTitle": "Free Peptide Tracker Spreadsheet: Know Your Refill Date",
+    "description": "A free spreadsheet to log prescribed peptide or NAD+ doses. It counts the doses left in each vial, names the last day and the day to ask for a refill, and works out what you pay a month. For Excel, Google Sheets and Numbers, with a one-page PDF log to print. No email and no account. It does not calculate doses: copy yours from the prescription label.\n\n{chapters}\n\nThis is price and regulatory information, not medical advice. A licensed clinician decides whether a treatment is right for you. Narrated with a synthetic voice.\n\nDownload the spreadsheet and the printable log:\n{link}",
+    "tags": [
+      "peptide tracker",
+      "peptide tracker spreadsheet",
+      "peptide log",
+      "peptide tracker app",
+      "peptide tracker google sheets",
+      "peptide journal",
+      "sermorelin tracker",
+      "injection log"
+    ]
+  }
+}

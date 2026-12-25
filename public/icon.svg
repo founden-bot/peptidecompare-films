@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Brand mark">
+  <!-- A hexagon (the molecule) split in two, its halves set at different heights (two prices side by side). -->
+  <rect width="64" height="64" rx="14" fill="#EBEBEC"/>
+  <g fill="#141416" stroke="#141416" stroke-width="3" stroke-linejoin="round">
+    <polygon points="29.75,18.50 29.75,54.50 14.16,45.50 14.16,27.50"/>
+    <polygon points="34.25,9.50 49.84,18.50 49.84,36.50 34.25,45.50"/>
+  </g>
+</svg>

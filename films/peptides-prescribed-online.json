@@ -1,0 +1,163 @@
+{
+  "slug": "peptides-prescribed-online",
+  "readOn": "2026-12-25",
+  "page": "/prescription",
+  "short": "online",
+  "stamp": "Read on US clinics' own pages, Dec 2026",
+  "thumb": {
+    "big": "What do clinics ask?",
+    "small": "Peptides prescribed online"
+  },
+  "shorts": [
+    0,
+    2,
+    4,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "How it works",
+      "kind": "title",
+      "kicker": "Prescribed peptides and NAD+",
+      "title": "How do you get peptides prescribed online?",
+      "sub": "What US clinics ask for, from their own pages",
+      "narration": "How do you get peptides prescribed online? We read the pages of more than 500 US clinics that offer it. Here is what they ask for, what it costs, and three questions to ask before you pay."
+    },
+    {
+      "chapter": "The three steps",
+      "kind": "list",
+      "heading": "Three steps",
+      "rows": [
+        {
+          "mark": "1",
+          "label": "You answer health questions",
+          "note": "History, medicines, allergies"
+        },
+        {
+          "mark": "2",
+          "label": "A licensed clinician decides",
+          "note": "Yes, no, or a call first"
+        },
+        {
+          "mark": "3",
+          "label": "A pharmacy ships it",
+          "note": "Only with a prescription in your name"
+        }
+      ],
+      "narration": "It works in three steps. You answer the clinic's health questions. A licensed clinician reviews your answers and decides. And if you are prescribed, a pharmacy ships it to you, in your own name. A site that skips the clinician is selling something else: vials that are not made for people."
+    },
+    {
+      "chapter": "What clinics ask for",
+      "kind": "bars",
+      "heading": "What clinics say they ask",
+      "caption": "Of the 379 clinics whose pages say, read in December 2026",
+      "unit": "Number of clinics. One clinic can be in more than one row.",
+      "bars": [
+        {
+          "label": "An online form is enough",
+          "value": 201,
+          "display": "201",
+          "tone": "main"
+        },
+        {
+          "label": "No charge if not prescribed",
+          "value": 154,
+          "display": "154",
+          "tone": "plain"
+        },
+        {
+          "label": "Video visit in some states",
+          "note": "Only where state law requires one",
+          "value": 64,
+          "display": "64",
+          "tone": "plain"
+        },
+        {
+          "label": "No lab work needed",
+          "note": "Said on the clinic's page",
+          "value": 24,
+          "display": "24",
+          "tone": "plain"
+        }
+      ],
+      "narration": "Of the 379 clinics whose pages say what they ask, 201 need only an online form. 64 add a video visit, but only where state law requires one. 24 say no lab work is needed. And 154 charge nothing if you are not prescribed."
+    },
+    {
+      "chapter": "What it costs a month",
+      "kind": "bars",
+      "heading": "What a month costs",
+      "caption": "The middle clinic's price per month, December 25, 2026",
+      "unit": "US dollars a month, paid in cash. The middle of all clinics we list for that treatment.",
+      "bars": [
+        {
+          "label": "Sermorelin",
+          "value": 181,
+          "display": "$181",
+          "tone": "main"
+        },
+        {
+          "label": "NAD+",
+          "value": 166,
+          "display": "$166",
+          "tone": "main"
+        },
+        {
+          "label": "Glutathione",
+          "value": 129,
+          "display": "$129",
+          "tone": "main"
+        }
+      ],
+      "narration": "What does it cost? These are cash prices, paid without insurance. At the middle clinic, sermorelin is 181 dollars a month, NAD+ is 166, and glutathione is 129. Some clinics charge less than half of that, so compare before you fill in a form."
+    },
+    {
+      "chapter": "Three questions before you pay",
+      "kind": "list",
+      "heading": "Ask before you pay",
+      "rows": [
+        {
+          "mark": "1",
+          "label": "Which pharmacy fills it?",
+          "note": "Most clinics don't say on their page"
+        },
+        {
+          "mark": "2",
+          "label": "Is there a membership on top?",
+          "note": "It can add to every month"
+        },
+        {
+          "mark": "3",
+          "label": "What if the answer is no?",
+          "note": "Do you get your money back?"
+        }
+      ],
+      "narration": "Three questions before you pay a clinic. Which pharmacy fills the prescription? Is there a membership on top of the price? And do you get your money back if the clinician says no?"
+    },
+    {
+      "chapter": "Every clinic's answers",
+      "kind": "outro",
+      "url": "peptidecompare.co/online",
+      "line": "Every clinic's answer, in its own words",
+      "lines": [
+        "Prescription required. Compounded medicines are not FDA-approved.",
+        "We publish prices and public records. We don't prescribe or sell medicine."
+      ],
+      "narration": "For each clinic's answers and prices, treatment by treatment, go to PeptideCompare.co/online."
+    }
+  ],
+  "youtube": {
+    "title": "How to Get Peptides Prescribed Online: What US Clinics Ask For and What It Costs",
+    "shortsTitle": "How to Get Peptides Prescribed Online: What Clinics Ask For",
+    "description": "What US online clinics ask for before they prescribe peptides or NAD+, read on their own pages in December 2026. Of the 379 clinics whose pages say, 201 need only an online form, 64 add a video visit only where state law requires one, 24 say no lab work is needed, and 154 charge nothing if you are not prescribed. A prescription from a licensed clinician is always required.\n\n{chapters}\n\nThis is price and regulatory information, not medical advice. A licensed clinician decides whether a treatment is right for you. Narrated with a synthetic voice.\n\nEvery clinic's requirements and prices:\n{link}",
+    "tags": [
+      "how to get peptides prescribed",
+      "peptide clinic online",
+      "peptide therapy online",
+      "peptide prescription",
+      "sermorelin online",
+      "nad injections online",
+      "peptide therapy cost",
+      "telehealth peptides"
+    ]
+  }
+}

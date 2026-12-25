@@ -1,0 +1,129 @@
+{
+  "slug": "sermorelin-vs-tesamorelin",
+  "readOn": "2026-12-25",
+  "page": "/compare/sermorelin-vs-tesamorelin",
+  "short": "versus",
+  "stamp": "FDA and PubMed records, Dec 2026",
+  "thumb": {
+    "big": "One is approved",
+    "small": "Sermorelin vs tesamorelin"
+  },
+  "shorts": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "scenes": [
+    {
+      "chapter": "What they share",
+      "kind": "title",
+      "kicker": "Two growth hormone peptides",
+      "title": "Sermorelin vs tesamorelin",
+      "sub": "Where each stands with the FDA, the studies, and what to ask a clinic",
+      "narration": "Sermorelin or tesamorelin? Both are prescribed injections that act on the same signal, the one that tells your body to release growth hormone. The big difference is where each one stands with the FDA."
+    },
+    {
+      "chapter": "FDA standing",
+      "kind": "versus",
+      "heading": "With the FDA",
+      "left": {
+        "value": "Discontinued",
+        "label": "Sermorelin was approved as Geref",
+        "note": "A pharmacy may still compound it on prescription",
+        "tone": "plain"
+      },
+      "right": {
+        "value": "Approved",
+        "label": "Tesamorelin is sold as Egrifta",
+        "note": "For excess belly fat in adults with HIV and lipodystrophy",
+        "tone": "main"
+      },
+      "narration": "Sermorelin was once an approved drug called Geref. It is no longer sold, but a licensed pharmacy can still compound sermorelin on prescription. Tesamorelin is approved today, as Egrifta, to reduce excess belly fat in adults with HIV and lipodystrophy."
+    },
+    {
+      "chapter": "The catch with tesamorelin",
+      "kind": "stat",
+      "heading": "The catch with tesamorelin",
+      "value": "A biologic",
+      "label": "The FDA says pharmacies may not compound biologics. Tesamorelin has been one since March 2020.",
+      "range": "Still, 57 US telehealth clinics list a price for tesamorelin (December 2026).",
+      "narration": "Here is the catch with tesamorelin. Since March 2020 the FDA has counted it as a biologic, and it says pharmacies may not compound those. Still, 57 US telehealth clinics list a price for it. If a clinic offers you tesamorelin, ask whether it is Egrifta or a compounded version."
+    },
+    {
+      "chapter": "How much each is studied",
+      "kind": "versus",
+      "heading": "Clinical trials in PubMed",
+      "left": {
+        "value": "9",
+        "label": "about sermorelin",
+        "note": "371 papers in all, 133 of them in animals only",
+        "tone": "plain"
+      },
+      "right": {
+        "value": "15",
+        "label": "about tesamorelin",
+        "note": "107 papers in all, 3 of them in animals only",
+        "tone": "main"
+      },
+      "narration": "On research, PubMed holds 9 clinical trials about sermorelin and 15 about tesamorelin. A count of trials doesn't say which one suits you. That is a question for a clinician."
+    },
+    {
+      "chapter": "What sermorelin costs",
+      "kind": "bars",
+      "heading": "What sermorelin costs a month",
+      "caption": "The middle clinic's price by form, December 25, 2026",
+      "unit": "US dollars a month, cash. Compounded sermorelin is not FDA-approved.",
+      "bars": [
+        {
+          "label": "Injection",
+          "note": "319 clinics",
+          "value": 183,
+          "display": "$183",
+          "tone": "main"
+        },
+        {
+          "label": "Tablets",
+          "note": "31 clinics",
+          "value": 159,
+          "display": "$159",
+          "tone": "plain"
+        },
+        {
+          "label": "Troches",
+          "note": "Dissolve in the mouth, 24 clinics",
+          "value": 148,
+          "display": "$148",
+          "tone": "plain"
+        }
+      ],
+      "narration": "Sermorelin comes in more than one form. At the middle clinic, a month of injections is 183 dollars, tablets are 159, and troches, which dissolve in your mouth, are 148. The form changes the price, so ask which one a clinic is quoting."
+    },
+    {
+      "chapter": "Side by side",
+      "kind": "outro",
+      "url": "peptidecompare.co/versus",
+      "line": "Side by side, with every record",
+      "lines": [
+        "Prescription required. Compounded medicines are not FDA-approved.",
+        "We publish prices and public records. We don't prescribe or sell medicine."
+      ],
+      "narration": "The two side by side, with each FDA record and every clinic's price, are at PeptideCompare.co/versus."
+    }
+  ],
+  "youtube": {
+    "title": "Sermorelin vs Tesamorelin: FDA Status, Studies and What to Ask a Clinic",
+    "shortsTitle": "Sermorelin vs Tesamorelin: Only One Is FDA-Approved Today",
+    "description": "Sermorelin and tesamorelin side by side. Tesamorelin is FDA-approved as Egrifta, to reduce excess abdominal fat in adults with HIV and lipodystrophy. It has been a biologic since March 23, 2020, and the FDA says biologics are not eligible for pharmacy compounding. Sermorelin was approved as Geref, since discontinued, and pharmacies may compound it on prescription. PubMed holds 9 clinical trials about sermorelin and 15 about tesamorelin (read December 2026).\n\n{chapters}\n\nThis is price and regulatory information, not medical advice. A licensed clinician decides whether a treatment is right for you. Narrated with a synthetic voice.\n\nBoth side by side, with every source:\n{link}",
+    "tags": [
+      "sermorelin vs tesamorelin",
+      "tesamorelin vs sermorelin",
+      "sermorelin",
+      "tesamorelin",
+      "egrifta",
+      "growth hormone peptides",
+      "sermorelin cost",
+      "ghrh peptides"
+    ]
+  }
+}
